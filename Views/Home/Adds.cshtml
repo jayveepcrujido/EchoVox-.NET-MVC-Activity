@@ -1,0 +1,86 @@
+@{
+    ViewData["Title"] = "Create your account";
+}
+
+<div class="container">
+        <div class="promo-banner">
+            <div class="coin-icon">◎</div>
+            <div class="promo-text">
+                Get $500 in ad credit when you spend $500! <a href="#">Terms Apply</a>
+            </div>
+        </div>
+
+        <div class="progress-section">
+            <div class="step-label">Step 2/3</div>
+            <div class="progress-bar">
+                <div class="progress-segment"></div>
+                <div class="progress-segment"></div>
+                <div class="progress-segment incomplete"></div>
+            </div>
+        </div>
+
+        <div class="form-card">
+            <h1>Create your account</h1>
+            <p class="subtitle">Let's start with the basics</p>
+
+            <form>
+                <div class="field">
+                    <label class="field-label">
+                        Business name<span class="asterisk">*</span>
+                    </label>
+                    <input type="text" class="text-input" placeholder="Ex. Camp Glow" />
+                </div>
+
+                <div class="field">
+                    <label class="field-label">
+                        Username<span class="asterisk">*</span>
+                        <span class="info-circle">?</span>
+                    </label>
+                    <input type="text" class="text-input" placeholder="Ex. camp-glow" />
+                </div>
+
+                <div class="two-columns">
+                    <div class="field">
+                        <label class="field-label">
+                            Country<span class="asterisk">*</span>
+                            <span class="info-circle">?</span>
+                        </label>
+                        <select class="select-input">
+                            <option>Philippines</option>
+                            <option>United States</option>
+                            <option>Canada</option>
+                        </select>
+                    </div>
+                    <div class="field">
+                        <label class="field-label">
+                            Currency<span class="asterisk">*</span>
+                            <span class="info-circle">?</span>
+                        </label>
+                        <select class="select-input">
+                            <option>Select...</option>
+                            <option>USD</option>
+                            <option>PHP</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="help-text">
+                    Used for billing and cannot be changed after sign up
+                </div>
+
+                <div class="checkbox-container">
+                    <input type="checkbox" class="checkbox-input" id="emailConsent" />
+                    <label for="emailConsent" class="checkbox-text">
+                        I agree to receive emails from Reddit about new features, optimization tips, and other news.
+                    </label>
+                </div>
+
+                <button type="button" class="submit-button">Next</button>
+            </form>
+        </div>
+
+        <div class="help-link">
+            Have questions? <a href="#">Book a call with an expert.</a>
+        </div>
+    </div>
+</div>
